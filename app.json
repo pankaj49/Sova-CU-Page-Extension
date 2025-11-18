@@ -1,0 +1,70 @@
+{
+  "id": "66ab7b72-1604-4e76-8513-87255998c24d",
+  "name": "SovaSolar_Customisation",
+  "publisher": "Trident",
+  "version": "1.0.0.61",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "name": "India GST",
+      "publisher": "Microsoft",
+      "id": "db643212-b7fb-4dd4-b5a8-cb44ac714461",
+      "version": "20.3.42673.43026"
+    },
+    {
+      "name": "India TDS",
+      "publisher": "Microsoft",
+      "id": "eae5779e-7797-4c4c-977e-7516652b7a65",
+      "version": "20.3.42673.43026"
+    },
+    {
+      "name": "Tax Engine",
+      "publisher": "Microsoft",
+      "id": "c1eafb3f-e397-468e-bdb4-ecc5c317ca00",
+      "version": "20.3.42673.43026"
+    },
+  {
+    "name": "India Tax Base",
+    "publisher": "Microsoft",
+    "version": "22.5.59966.60493",
+    "id": "d3c551dd-5903-4194-b153-04ced9d29a2c"
+  },
+  {
+  "name": "Letter Of Credit",
+  "publisher": "Trident Information Systems Pvt. Ltd.",
+  "id": "3c867a23-20f8-4c00-bae1-e91114c87313",
+  "version": "1.0.0.0"
+  },
+  {
+    "name": "Quality Control",
+    "publisher": "Trident Information Systems Pvt. Ltd.",
+    "id": "90502fc8-b32b-4f3b-b8b4-db4f0ba6677b",
+    "version": "1.0.0.49"
+  }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "21.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 70000
+    }
+  ],
+  "resourceExposurePolicy": {
+   "allowDebugging": false,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "10.0",
+  "target": "Cloud",
+  "features": [
+    "NoImplicitWith"
+  ]
+}

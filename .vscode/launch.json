@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Microsoft cloud sandbox",
+            "request": "launch",
+            "server": "https://businesscentral.dynamics.com/6d37c8b5-9981-4218-bcb9-a9b2a0cf2d16/ProductionCopy_13112025",
+            "type": "al",
+            "environmentType": "Sandbox",
+           "environmentName":"ProductionCopy_13112025",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "schemaUpdateMode": "ForceSync",
+            "tenant": "6d37c8b5-9981-4218-bcb9-a9b2a0cf2d16"
+        }
+    ]
+}
